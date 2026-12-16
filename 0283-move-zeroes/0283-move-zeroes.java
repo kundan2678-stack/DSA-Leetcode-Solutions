@@ -7,7 +7,7 @@ class Solution {
                 i++;
             }
         }
-        for(    ; i<nums.length;++i){
+        for( ; i<nums.length;++i){
             nums[i] = 0;
         }
         
